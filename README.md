@@ -436,6 +436,12 @@ The test suite starts a throwaway PostgreSQL cluster when the PostgreSQL binarie
 are installed and skips those tests otherwise. `CHANGELOG.md` lists what changed
 in each release.
 
+## Openflare Technologies Ecosystem
+
+This project is part of the **Openflare Technologies Ecosystem**, created by **Rajandran R** and developed and maintained by **Openflare Technologies**.
+
+Website: [openflare.in](https://openflare.in)
+
 ## License
 
 Copyright 2026 the tickpipe authors.
